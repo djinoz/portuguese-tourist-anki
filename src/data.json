@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "hotels-01",
+    "category": "Hotels",
+    "pt": "Tenho uma reserva em nome de ___.",
+    "en": "I have a reservation under the name ___.",
+    "note": "Use your name after em nome de."
+  },
+  {
+    "id": "hotels-02",
+    "category": "Hotels",
+    "pt": "A que horas é o check-in?",
+    "en": "What time is check-in?",
+    "note": ""
+  },
+  {
+    "id": "hotels-03",
+    "category": "Hotels",
+    "pt": "A que horas é o check-out?",
+    "en": "What time is check-out?",
+    "note": ""
+  },
+  {
+    "id": "hotels-04",
+    "category": "Hotels",
+    "pt": "O café da manhã está incluído?",
+    "en": "Is breakfast included?",
+    "note": ""
+  },
+  {
+    "id": "hotels-05",
+    "category": "Hotels",
+    "pt": "Pode guardar minha bagagem?",
+    "en": "Can you store my luggage?",
+    "note": ""
+  },
+  {
+    "id": "hotels-06",
+    "category": "Hotels",
+    "pt": "Preciso de uma toalha, por favor.",
+    "en": "I need a towel, please.",
+    "note": ""
+  },
+  {
+    "id": "hotels-07",
+    "category": "Hotels",
+    "pt": "O ar-condicionado não está funcionando.",
+    "en": "The air conditioning is not working.",
+    "note": ""
+  },
+  {
+    "id": "hotels-08",
+    "category": "Hotels",
+    "pt": "O Wi-Fi não está funcionando.",
+    "en": "The Wi-Fi is not working.",
+    "note": ""
+  },
+  {
+    "id": "hotels-09",
+    "category": "Hotels",
+    "pt": "Qual é a senha do Wi-Fi?",
+    "en": "What is the Wi-Fi password?",
+    "note": ""
+  },
+  {
+    "id": "hotels-10",
+    "category": "Hotels",
+    "pt": "Meu quarto ainda não está pronto.",
+    "en": "My room is not ready yet.",
+    "note": ""
+  },
+  {
+    "id": "hotels-11",
+    "category": "Hotels",
+    "pt": "Posso trocar de quarto?",
+    "en": "Can I change rooms?",
+    "note": ""
+  },
+  {
+    "id": "hotels-12",
+    "category": "Hotels",
+    "pt": "Há um quarto disponível para esta noite?",
+    "en": "Is there a room available for tonight?",
+    "note": ""
+  },
+  {
+    "id": "hotels-13",
+    "category": "Hotels",
+    "pt": "O quarto fica em que andar?",
+    "en": "What floor is the room on?",
+    "note": ""
+  },
+  {
+    "id": "hotels-14",
+    "category": "Hotels",
+    "pt": "Onde fica o elevador?",
+    "en": "Where is the elevator?",
+    "note": ""
+  },
+  {
+    "id": "hotels-15",
+    "category": "Hotels",
+    "pt": "Pode chamar um táxi para mim?",
+    "en": "Can you call a taxi for me?",
+    "note": ""
+  },
+  {
+    "id": "hotels-16",
+    "category": "Hotels",
+    "pt": "Gostaria de estender minha estadia.",
+    "en": "I would like to extend my stay.",
+    "note": ""
+  },
+  {
+    "id": "hotels-17",
+    "category": "Hotels",
+    "pt": "A conta, por favor.",
+    "en": "The bill, please.",
+    "note": ""
+  },
+  {
+    "id": "hotels-18",
+    "category": "Hotels",
+    "pt": "Posso pagar com cartão?",
+    "en": "Can I pay by card?",
+    "note": ""
+  },
+  {
+    "id": "hotels-19",
+    "category": "Hotels",
+    "pt": "Preciso de ajuda com a chave.",
+    "en": "I need help with the key.",
+    "note": ""
+  },
+  {
+    "id": "hotels-20",
+    "category": "Hotels",
+    "pt": "Obrigado pela hospitalidade.",
+    "en": "Thank you for your hospitality.",
+    "note": ""
+  },
+  {
+    "id": "shopping-01",
+    "category": "Shopping",
+    "pt": "Quanto custa?",
+    "en": "How much does it cost?",
+    "note": ""
+  },
+  {
+    "id": "shopping-02",
+    "category": "Shopping",
+    "pt": "É muito caro.",
+    "en": "It is very expensive.",
+    "note": ""
+  },
+  {
+    "id": "shopping-03",
+    "category": "Shopping",
+    "pt": "Tem algo mais barato?",
+    "en": "Do you have something cheaper?",
+    "note": ""
+  },
+  {
+    "id": "shopping-04",
+    "category": "Shopping",
+    "pt": "Estou só olhando.",
+    "en": "I am just looking.",
+    "note": ""
+  },
+  {
+    "id": "shopping-05",
+    "category": "Shopping",
+    "pt": "Posso experimentar?",
+    "en": "Can I try it on?",
+    "note": ""
+  },
+  {
+    "id": "shopping-06",
+    "category": "Shopping",
+    "pt": "Tem outro tamanho?",
+    "en": "Do you have another size?",
+    "note": ""
+  },
+  {
+    "id": "shopping-07",
+    "category": "Shopping",
+    "pt": "Tem outra cor?",
+    "en": "Do you have another color?",
+    "note": ""
+  },
+  {
+    "id": "shopping-08",
+    "category": "Shopping",
+    "pt": "Onde ficam os provadores?",
+    "en": "Where are the fitting rooms?",
+    "note": ""
+  },
+  {
+    "id": "shopping-09",
+    "category": "Shopping",
+    "pt": "Aceita cartão?",
+    "en": "Do you accept cards?",
+    "note": ""
+  },
+  {
+    "id": "shopping-10",
+    "category": "Shopping",
+    "pt": "Aceita dinheiro?",
+    "en": "Do you accept cash?",
+    "note": ""
+  },
+  {
+    "id": "shopping-11",
+    "category": "Shopping",
+    "pt": "Preciso de uma sacola, por favor.",
+    "en": "I need a bag, please.",
+    "note": ""
+  },
+  {
+    "id": "shopping-12",
+    "category": "Shopping",
+    "pt": "Pode me dar um recibo?",
+    "en": "Can you give me a receipt?",
+    "note": ""
+  },
+  {
+    "id": "shopping-13",
+    "category": "Shopping",
+    "pt": "Quero devolver este produto.",
+    "en": "I want to return this product.",
+    "note": ""
+  },
+  {
+    "id": "shopping-14",
+    "category": "Shopping",
+    "pt": "Estou procurando um presente.",
+    "en": "I am looking for a gift.",
+    "note": ""
+  },
+  {
+    "id": "shopping-15",
+    "category": "Shopping",
+    "pt": "É feito no Brasil?",
+    "en": "Is it made in Brazil?",
+    "note": ""
+  },
+  {
+    "id": "shopping-16",
+    "category": "Shopping",
+    "pt": "Onde posso comprar um carregador?",
+    "en": "Where can I buy a charger?",
+    "note": ""
+  },
+  {
+    "id": "shopping-17",
+    "category": "Shopping",
+    "pt": "Você tem protetor solar?",
+    "en": "Do you have sunscreen?",
+    "note": ""
+  },
+  {
+    "id": "shopping-18",
+    "category": "Shopping",
+    "pt": "Quero trocar este item.",
+    "en": "I want to exchange this item.",
+    "note": ""
+  },
+  {
+    "id": "shopping-19",
+    "category": "Shopping",
+    "pt": "O preço inclui impostos?",
+    "en": "Does the price include taxes?",
+    "note": ""
+  },
+  {
+    "id": "shopping-20",
+    "category": "Shopping",
+    "pt": "Pode embrulhar para presente?",
+    "en": "Can you gift-wrap it?",
+    "note": ""
+  },
+  {
+    "id": "food-01",
+    "category": "Food",
+    "pt": "Uma mesa para dois, por favor.",
+    "en": "A table for two, please.",
+    "note": ""
+  },
+  {
+    "id": "food-02",
+    "category": "Food",
+    "pt": "Tem um cardápio em inglês?",
+    "en": "Do you have an English menu?",
+    "note": ""
+  },
+  {
+    "id": "food-03",
+    "category": "Food",
+    "pt": "O que você recomenda?",
+    "en": "What do you recommend?",
+    "note": ""
+  },
+  {
+    "id": "food-04",
+    "category": "Food",
+    "pt": "Sou vegetariano/vegetariana.",
+    "en": "I am vegetarian.",
+    "note": "Choose the ending that fits you."
+  },
+  {
+    "id": "food-05",
+    "category": "Food",
+    "pt": "Não como carne.",
+    "en": "I do not eat meat.",
+    "note": ""
+  },
+  {
+    "id": "food-06",
+    "category": "Food",
+    "pt": "Tenho alergia a amendoim.",
+    "en": "I am allergic to peanuts.",
+    "note": ""
+  },
+  {
+    "id": "food-07",
+    "category": "Food",
+    "pt": "Sem pimenta, por favor.",
+    "en": "No chilli, please.",
+    "note": ""
+  },
+  {
+    "id": "food-08",
+    "category": "Food",
+    "pt": "Sem cebola, por favor.",
+    "en": "No onion, please.",
+    "note": ""
+  },
+  {
+    "id": "food-09",
+    "category": "Food",
+    "pt": "Água sem gás, por favor.",
+    "en": "Still water, please.",
+    "note": ""
+  },
+  {
+    "id": "food-10",
+    "category": "Food",
+    "pt": "Uma cerveja, por favor.",
+    "en": "A beer, please.",
+    "note": ""
+  },
+  {
+    "id": "food-11",
+    "category": "Food",
+    "pt": "A comida está deliciosa.",
+    "en": "The food is delicious.",
+    "note": ""
+  },
+  {
+    "id": "food-12",
+    "category": "Food",
+    "pt": "Pode trazer a conta?",
+    "en": "Can you bring the bill?",
+    "note": ""
+  },
+  {
+    "id": "food-13",
+    "category": "Food",
+    "pt": "Está incluído o serviço?",
+    "en": "Is service included?",
+    "note": ""
+  },
+  {
+    "id": "food-14",
+    "category": "Food",
+    "pt": "Posso pagar separadamente?",
+    "en": "Can we pay separately?",
+    "note": ""
+  },
+  {
+    "id": "food-15",
+    "category": "Food",
+    "pt": "Para viagem, por favor.",
+    "en": "To take away, please.",
+    "note": ""
+  },
+  {
+    "id": "food-16",
+    "category": "Food",
+    "pt": "Onde fica o banheiro?",
+    "en": "Where is the bathroom?",
+    "note": ""
+  },
+  {
+    "id": "food-17",
+    "category": "Food",
+    "pt": "Estou cheio/cheia.",
+    "en": "I am full.",
+    "note": "Choose the ending that fits you."
+  },
+  {
+    "id": "food-18",
+    "category": "Food",
+    "pt": "Tenho intolerância à lactose.",
+    "en": "I am lactose intolerant.",
+    "note": ""
+  },
+  {
+    "id": "food-19",
+    "category": "Food",
+    "pt": "Este prato contém glúten?",
+    "en": "Does this dish contain gluten?",
+    "note": ""
+  },
+  {
+    "id": "food-20",
+    "category": "Food",
+    "pt": "Bom apetite!",
+    "en": "Enjoy your meal!",
+    "note": ""
+  },
+  {
+    "id": "directions-01",
+    "category": "Directions",
+    "pt": "Onde fica ___?",
+    "en": "Where is ___?",
+    "note": ""
+  },
+  {
+    "id": "directions-02",
+    "category": "Directions",
+    "pt": "Como chego à praia?",
+    "en": "How do I get to the beach?",
+    "note": ""
+  },
+  {
+    "id": "directions-03",
+    "category": "Directions",
+    "pt": "É longe daqui?",
+    "en": "Is it far from here?",
+    "note": ""
+  },
+  {
+    "id": "directions-04",
+    "category": "Directions",
+    "pt": "Pode mostrar no mapa?",
+    "en": "Can you show me on the map?",
+    "note": ""
+  },
+  {
+    "id": "directions-05",
+    "category": "Directions",
+    "pt": "Vire à esquerda.",
+    "en": "Turn left.",
+    "note": ""
+  },
+  {
+    "id": "directions-06",
+    "category": "Directions",
+    "pt": "Vire à direita.",
+    "en": "Turn right.",
+    "note": ""
+  },
+  {
+    "id": "directions-07",
+    "category": "Directions",
+    "pt": "Siga em frente.",
+    "en": "Go straight ahead.",
+    "note": ""
+  },
+  {
+    "id": "directions-08",
+    "category": "Directions",
+    "pt": "Fica perto daqui.",
+    "en": "It is near here.",
+    "note": ""
+  },
+  {
+    "id": "directions-09",
+    "category": "Directions",
+    "pt": "Fica depois da praça.",
+    "en": "It is past the square.",
+    "note": ""
+  },
+  {
+    "id": "directions-10",
+    "category": "Directions",
+    "pt": "Fica em frente ao hotel.",
+    "en": "It is opposite the hotel.",
+    "note": ""
+  },
+  {
+    "id": "directions-11",
+    "category": "Directions",
+    "pt": "Qual é o caminho mais rápido?",
+    "en": "What is the fastest way?",
+    "note": ""
+  },
+  {
+    "id": "directions-12",
+    "category": "Directions",
+    "pt": "Estou perdido/perdida.",
+    "en": "I am lost.",
+    "note": "Choose the ending that fits you."
+  },
+  {
+    "id": "directions-13",
+    "category": "Directions",
+    "pt": "Pode repetir mais devagar?",
+    "en": "Can you repeat more slowly?",
+    "note": ""
+  },
+  {
+    "id": "directions-14",
+    "category": "Directions",
+    "pt": "Não entendi.",
+    "en": "I did not understand.",
+    "note": ""
+  },
+  {
+    "id": "directions-15",
+    "category": "Directions",
+    "pt": "Pode falar mais devagar?",
+    "en": "Can you speak more slowly?",
+    "note": ""
+  },
+  {
+    "id": "directions-16",
+    "category": "Directions",
+    "pt": "É aqui?",
+    "en": "Is it here?",
+    "note": ""
+  },
+  {
+    "id": "directions-17",
+    "category": "Directions",
+    "pt": "Quanto tempo leva a pé?",
+    "en": "How long does it take on foot?",
+    "note": ""
+  },
+  {
+    "id": "directions-18",
+    "category": "Directions",
+    "pt": "Qual é o endereço?",
+    "en": "What is the address?",
+    "note": ""
+  },
+  {
+    "id": "directions-19",
+    "category": "Directions",
+    "pt": "Você pode me ajudar?",
+    "en": "Can you help me?",
+    "note": ""
+  },
+  {
+    "id": "directions-20",
+    "category": "Directions",
+    "pt": "Obrigado/obrigada pela ajuda.",
+    "en": "Thank you for the help.",
+    "note": "Choose the ending that fits you."
+  },
+  {
+    "id": "taxis-and-travel-01",
+    "category": "Taxis & Travel",
+    "pt": "Pode me levar a este endereço?",
+    "en": "Can you take me to this address?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-02",
+    "category": "Taxis & Travel",
+    "pt": "Quanto custa até o aeroporto?",
+    "en": "How much is it to the airport?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-03",
+    "category": "Taxis & Travel",
+    "pt": "Pode ligar o taxímetro?",
+    "en": "Can you turn on the meter?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-04",
+    "category": "Taxis & Travel",
+    "pt": "Pare aqui, por favor.",
+    "en": "Stop here, please.",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-05",
+    "category": "Taxis & Travel",
+    "pt": "Pode esperar um minuto?",
+    "en": "Can you wait one minute?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-06",
+    "category": "Taxis & Travel",
+    "pt": "Onde compro uma passagem?",
+    "en": "Where do I buy a ticket?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-07",
+    "category": "Taxis & Travel",
+    "pt": "Um bilhete de ida, por favor.",
+    "en": "A one-way ticket, please.",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-08",
+    "category": "Taxis & Travel",
+    "pt": "Um bilhete de ida e volta, por favor.",
+    "en": "A return ticket, please.",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-09",
+    "category": "Taxis & Travel",
+    "pt": "Qual plataforma devo usar?",
+    "en": "Which platform should I use?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-10",
+    "category": "Taxis & Travel",
+    "pt": "O trem está atrasado?",
+    "en": "Is the train delayed?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-11",
+    "category": "Taxis & Travel",
+    "pt": "Onde fica a estação?",
+    "en": "Where is the station?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-12",
+    "category": "Taxis & Travel",
+    "pt": "O ônibus passa por ___?",
+    "en": "Does the bus go through ___?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-13",
+    "category": "Taxis & Travel",
+    "pt": "Preciso descer na próxima parada.",
+    "en": "I need to get off at the next stop.",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-14",
+    "category": "Taxis & Travel",
+    "pt": "Este lugar está ocupado?",
+    "en": "Is this seat taken?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-15",
+    "category": "Taxis & Travel",
+    "pt": "Que horas sai o próximo ônibus?",
+    "en": "What time does the next bus leave?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-16",
+    "category": "Taxis & Travel",
+    "pt": "Meu voo foi cancelado.",
+    "en": "My flight was cancelled.",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-17",
+    "category": "Taxis & Travel",
+    "pt": "Onde retiro minha bagagem?",
+    "en": "Where do I collect my luggage?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-18",
+    "category": "Taxis & Travel",
+    "pt": "Meu voo está no horário?",
+    "en": "Is my flight on time?",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-19",
+    "category": "Taxis & Travel",
+    "pt": "Preciso fazer o check-in.",
+    "en": "I need to check in.",
+    "note": ""
+  },
+  {
+    "id": "taxis-and-travel-20",
+    "category": "Taxis & Travel",
+    "pt": "Pode me indicar um transporte barato?",
+    "en": "Can you suggest an inexpensive transport option?",
+    "note": ""
+  },
+  {
+    "id": "weather-01",
+    "category": "Weather",
+    "pt": "Como está o tempo hoje?",
+    "en": "What is the weather like today?",
+    "note": ""
+  },
+  {
+    "id": "weather-02",
+    "category": "Weather",
+    "pt": "Vai chover?",
+    "en": "Is it going to rain?",
+    "note": ""
+  },
+  {
+    "id": "weather-03",
+    "category": "Weather",
+    "pt": "Está muito quente.",
+    "en": "It is very hot.",
+    "note": ""
+  },
+  {
+    "id": "weather-04",
+    "category": "Weather",
+    "pt": "Está muito frio.",
+    "en": "It is very cold.",
+    "note": ""
+  },
+  {
+    "id": "weather-05",
+    "category": "Weather",
+    "pt": "Está ensolarado.",
+    "en": "It is sunny.",
+    "note": ""
+  },
+  {
+    "id": "weather-06",
+    "category": "Weather",
+    "pt": "Está nublado.",
+    "en": "It is cloudy.",
+    "note": ""
+  },
+  {
+    "id": "weather-07",
+    "category": "Weather",
+    "pt": "Está ventando.",
+    "en": "It is windy.",
+    "note": ""
+  },
+  {
+    "id": "weather-08",
+    "category": "Weather",
+    "pt": "A previsão diz que vai chover.",
+    "en": "The forecast says it will rain.",
+    "note": ""
+  },
+  {
+    "id": "weather-09",
+    "category": "Weather",
+    "pt": "Preciso de um guarda-chuva.",
+    "en": "I need an umbrella.",
+    "note": ""
+  },
+  {
+    "id": "weather-10",
+    "category": "Weather",
+    "pt": "Posso sentar na sombra?",
+    "en": "Can I sit in the shade?",
+    "note": ""
+  },
+  {
+    "id": "weather-11",
+    "category": "Weather",
+    "pt": "A praia está aberta?",
+    "en": "Is the beach open?",
+    "note": ""
+  },
+  {
+    "id": "weather-12",
+    "category": "Weather",
+    "pt": "O mar está calmo?",
+    "en": "Is the sea calm?",
+    "note": ""
+  },
+  {
+    "id": "weather-13",
+    "category": "Weather",
+    "pt": "Tem risco de tempestade?",
+    "en": "Is there a risk of a storm?",
+    "note": ""
+  },
+  {
+    "id": "weather-14",
+    "category": "Weather",
+    "pt": "A temperatura vai cair?",
+    "en": "Will the temperature drop?",
+    "note": ""
+  },
+  {
+    "id": "weather-15",
+    "category": "Weather",
+    "pt": "Que época é melhor para visitar?",
+    "en": "What time of year is best to visit?",
+    "note": ""
+  },
+  {
+    "id": "weather-16",
+    "category": "Weather",
+    "pt": "O sol está forte hoje.",
+    "en": "The sun is strong today.",
+    "note": ""
+  },
+  {
+    "id": "weather-17",
+    "category": "Weather",
+    "pt": "Preciso de água.",
+    "en": "I need water.",
+    "note": ""
+  },
+  {
+    "id": "weather-18",
+    "category": "Weather",
+    "pt": "Onde posso me proteger da chuva?",
+    "en": "Where can I shelter from the rain?",
+    "note": ""
+  },
+  {
+    "id": "weather-19",
+    "category": "Weather",
+    "pt": "A trilha está segura com este tempo?",
+    "en": "Is the trail safe in this weather?",
+    "note": ""
+  },
+  {
+    "id": "weather-20",
+    "category": "Weather",
+    "pt": "Vamos esperar a chuva passar.",
+    "en": "Let us wait for the rain to pass.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-01",
+    "category": "Emergencies",
+    "pt": "Preciso de ajuda!",
+    "en": "I need help!",
+    "note": ""
+  },
+  {
+    "id": "emergencies-02",
+    "category": "Emergencies",
+    "pt": "Chame a polícia, por favor.",
+    "en": "Call the police, please.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-03",
+    "category": "Emergencies",
+    "pt": "Chame uma ambulância, por favor.",
+    "en": "Call an ambulance, please.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-04",
+    "category": "Emergencies",
+    "pt": "Chame os bombeiros, por favor.",
+    "en": "Call the fire department, please.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-05",
+    "category": "Emergencies",
+    "pt": "Qual é o número de emergência?",
+    "en": "What is the emergency number?",
+    "note": ""
+  },
+  {
+    "id": "emergencies-06",
+    "category": "Emergencies",
+    "pt": "Estou ferido/ferida.",
+    "en": "I am injured.",
+    "note": "Choose the ending that fits you."
+  },
+  {
+    "id": "emergencies-07",
+    "category": "Emergencies",
+    "pt": "Estou passando mal.",
+    "en": "I feel sick.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-08",
+    "category": "Emergencies",
+    "pt": "Preciso de um médico.",
+    "en": "I need a doctor.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-09",
+    "category": "Emergencies",
+    "pt": "Onde fica o hospital?",
+    "en": "Where is the hospital?",
+    "note": ""
+  },
+  {
+    "id": "emergencies-10",
+    "category": "Emergencies",
+    "pt": "Onde fica a farmácia?",
+    "en": "Where is the pharmacy?",
+    "note": ""
+  },
+  {
+    "id": "emergencies-11",
+    "category": "Emergencies",
+    "pt": "Perdi meu passaporte.",
+    "en": "I lost my passport.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-12",
+    "category": "Emergencies",
+    "pt": "Minha carteira foi roubada.",
+    "en": "My wallet was stolen.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-13",
+    "category": "Emergencies",
+    "pt": "Preciso falar com meu consulado.",
+    "en": "I need to speak with my consulate.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-14",
+    "category": "Emergencies",
+    "pt": "Não me sinto seguro/segura.",
+    "en": "I do not feel safe.",
+    "note": "Choose the ending that fits you."
+  },
+  {
+    "id": "emergencies-15",
+    "category": "Emergencies",
+    "pt": "Há um incêndio!",
+    "en": "There is a fire!",
+    "note": ""
+  },
+  {
+    "id": "emergencies-16",
+    "category": "Emergencies",
+    "pt": "Estou tendo uma reação alérgica.",
+    "en": "I am having an allergic reaction.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-17",
+    "category": "Emergencies",
+    "pt": "Não consigo respirar.",
+    "en": "I cannot breathe.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-18",
+    "category": "Emergencies",
+    "pt": "Fui separado/separada do meu grupo.",
+    "en": "I have been separated from my group.",
+    "note": "Choose the ending that fits you."
+  },
+  {
+    "id": "emergencies-19",
+    "category": "Emergencies",
+    "pt": "Por favor, não toque nisso.",
+    "en": "Please do not touch that.",
+    "note": ""
+  },
+  {
+    "id": "emergencies-20",
+    "category": "Emergencies",
+    "pt": "Você pode ficar comigo?",
+    "en": "Can you stay with me?",
+    "note": ""
+  },
+  {
+    "id": "friends-01",
+    "category": "Friends",
+    "pt": "Você fala inglês?",
+    "en": "Do you speak English?",
+    "note": ""
+  },
+  {
+    "id": "friends-02",
+    "category": "Friends",
+    "pt": "Eu falo um pouco de português.",
+    "en": "I speak a little Portuguese.",
+    "note": ""
+  },
+  {
+    "id": "friends-03",
+    "category": "Friends",
+    "pt": "Estou aprendendo português.",
+    "en": "I am learning Portuguese.",
+    "note": ""
+  },
+  {
+    "id": "friends-04",
+    "category": "Friends",
+    "pt": "Como se diz ___ em português?",
+    "en": "How do you say ___ in Portuguese?",
+    "note": ""
+  },
+  {
+    "id": "friends-05",
+    "category": "Friends",
+    "pt": "Pode escrever, por favor?",
+    "en": "Can you write it down, please?",
+    "note": ""
+  },
+  {
+    "id": "friends-06",
+    "category": "Friends",
+    "pt": "Qual é o seu nome?",
+    "en": "What is your name?",
+    "note": ""
+  },
+  {
+    "id": "friends-07",
+    "category": "Friends",
+    "pt": "Meu nome é ___.",
+    "en": "My name is ___.",
+    "note": ""
+  },
+  {
+    "id": "friends-08",
+    "category": "Friends",
+    "pt": "De onde você é?",
+    "en": "Where are you from?",
+    "note": ""
+  },
+  {
+    "id": "friends-09",
+    "category": "Friends",
+    "pt": "Sou da Austrália.",
+    "en": "I am from Australia.",
+    "note": ""
+  },
+  {
+    "id": "friends-10",
+    "category": "Friends",
+    "pt": "Prazer em conhecer você.",
+    "en": "Nice to meet you.",
+    "note": ""
+  },
+  {
+    "id": "friends-11",
+    "category": "Friends",
+    "pt": "O que você faz?",
+    "en": "What do you do?",
+    "note": ""
+  },
+  {
+    "id": "friends-12",
+    "category": "Friends",
+    "pt": "Você mora aqui?",
+    "en": "Do you live here?",
+    "note": ""
+  },
+  {
+    "id": "friends-13",
+    "category": "Friends",
+    "pt": "Quer tomar um café?",
+    "en": "Would you like to have a coffee?",
+    "note": ""
+  },
+  {
+    "id": "friends-14",
+    "category": "Friends",
+    "pt": "Vamos dar uma volta?",
+    "en": "Shall we go for a walk?",
+    "note": ""
+  },
+  {
+    "id": "friends-15",
+    "category": "Friends",
+    "pt": "Que lugar você recomenda?",
+    "en": "What place do you recommend?",
+    "note": ""
+  },
+  {
+    "id": "friends-16",
+    "category": "Friends",
+    "pt": "Foi muito bom conversar com você.",
+    "en": "It was great talking with you.",
+    "note": ""
+  },
+  {
+    "id": "friends-17",
+    "category": "Friends",
+    "pt": "Até logo!",
+    "en": "See you soon!",
+    "note": ""
+  },
+  {
+    "id": "friends-18",
+    "category": "Friends",
+    "pt": "Até amanhã!",
+    "en": "See you tomorrow!",
+    "note": ""
+  },
+  {
+    "id": "friends-19",
+    "category": "Friends",
+    "pt": "Saúde!",
+    "en": "Cheers!",
+    "note": ""
+  },
+  {
+    "id": "friends-20",
+    "category": "Friends",
+    "pt": "Que legal!",
+    "en": "That is cool!",
+    "note": ""
+  },
+  {
+    "id": "romance-01",
+    "category": "Romance",
+    "pt": "Você está solteiro/solteira?",
+    "en": "Are you single?",
+    "note": ""
+  },
+  {
+    "id": "romance-02",
+    "category": "Romance",
+    "pt": "Posso sentar com você?",
+    "en": "May I sit with you?",
+    "note": ""
+  },
+  {
+    "id": "romance-03",
+    "category": "Romance",
+    "pt": "Gostaria de sair comigo?",
+    "en": "Would you like to go out with me?",
+    "note": ""
+  },
+  {
+    "id": "romance-04",
+    "category": "Romance",
+    "pt": "Você gostaria de dançar?",
+    "en": "Would you like to dance?",
+    "note": ""
+  },
+  {
+    "id": "romance-05",
+    "category": "Romance",
+    "pt": "Você é muito simpático/simpática.",
+    "en": "You are very nice.",
+    "note": "Choose the ending that fits you."
+  },
+  {
+    "id": "romance-06",
+    "category": "Romance",
+    "pt": "Gosto de conversar com você.",
+    "en": "I like talking with you.",
+    "note": ""
+  },
+  {
+    "id": "romance-07",
+    "category": "Romance",
+    "pt": "Quero conhecer você melhor.",
+    "en": "I want to get to know you better.",
+    "note": ""
+  },
+  {
+    "id": "romance-08",
+    "category": "Romance",
+    "pt": "Você tem um sorriso lindo.",
+    "en": "You have a beautiful smile.",
+    "note": ""
+  },
+  {
+    "id": "romance-09",
+    "category": "Romance",
+    "pt": "Posso te convidar para jantar?",
+    "en": "May I invite you to dinner?",
+    "note": ""
+  },
+  {
+    "id": "romance-10",
+    "category": "Romance",
+    "pt": "Quer trocar contatos?",
+    "en": "Would you like to exchange contact details?",
+    "note": ""
+  },
+  {
+    "id": "romance-11",
+    "category": "Romance",
+    "pt": "Posso te mandar uma mensagem?",
+    "en": "May I message you?",
+    "note": ""
+  },
+  {
+    "id": "romance-12",
+    "category": "Romance",
+    "pt": "Foi um prazer te conhecer.",
+    "en": "It was a pleasure meeting you.",
+    "note": ""
+  },
+  {
+    "id": "romance-13",
+    "category": "Romance",
+    "pt": "Quero te ver de novo.",
+    "en": "I want to see you again.",
+    "note": ""
+  },
+  {
+    "id": "romance-14",
+    "category": "Romance",
+    "pt": "Você gostaria de tomar algo?",
+    "en": "Would you like to have a drink?",
+    "note": ""
+  },
+  {
+    "id": "romance-15",
+    "category": "Romance",
+    "pt": "Eu gosto de você.",
+    "en": "I like you.",
+    "note": ""
+  },
+  {
+    "id": "romance-16",
+    "category": "Romance",
+    "pt": "Estou interessado/interessada em você.",
+    "en": "I am interested in you.",
+    "note": "Choose the ending that fits you."
+  },
+  {
+    "id": "romance-17",
+    "category": "Romance",
+    "pt": "Posso te beijar?",
+    "en": "May I kiss you?",
+    "note": ""
+  },
+  {
+    "id": "romance-18",
+    "category": "Romance",
+    "pt": "Tudo bem se eu parar?",
+    "en": "Is it okay if I stop?",
+    "note": ""
+  },
+  {
+    "id": "romance-19",
+    "category": "Romance",
+    "pt": "Respeito a sua decisão.",
+    "en": "I respect your decision.",
+    "note": ""
+  },
+  {
+    "id": "romance-20",
+    "category": "Romance",
+    "pt": "Boa noite, durma bem.",
+    "en": "Good night, sleep well.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-01",
+    "category": "Basics & Courtesy",
+    "pt": "Olá!",
+    "en": "Hello!",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-02",
+    "category": "Basics & Courtesy",
+    "pt": "Bom dia!",
+    "en": "Good morning!",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-03",
+    "category": "Basics & Courtesy",
+    "pt": "Boa tarde!",
+    "en": "Good afternoon!",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-04",
+    "category": "Basics & Courtesy",
+    "pt": "Boa noite!",
+    "en": "Good evening!",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-05",
+    "category": "Basics & Courtesy",
+    "pt": "Por favor.",
+    "en": "Please.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-06",
+    "category": "Basics & Courtesy",
+    "pt": "Obrigado/obrigada.",
+    "en": "Thank you.",
+    "note": "Choose the ending that fits you."
+  },
+  {
+    "id": "basics-and-courtesy-07",
+    "category": "Basics & Courtesy",
+    "pt": "De nada.",
+    "en": "You are welcome.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-08",
+    "category": "Basics & Courtesy",
+    "pt": "Desculpe.",
+    "en": "Sorry / excuse me.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-09",
+    "category": "Basics & Courtesy",
+    "pt": "Com licença.",
+    "en": "Excuse me.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-10",
+    "category": "Basics & Courtesy",
+    "pt": "Sim.",
+    "en": "Yes.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-11",
+    "category": "Basics & Courtesy",
+    "pt": "Não.",
+    "en": "No.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-12",
+    "category": "Basics & Courtesy",
+    "pt": "Talvez.",
+    "en": "Maybe.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-13",
+    "category": "Basics & Courtesy",
+    "pt": "Tudo bem.",
+    "en": "It is okay / all right.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-14",
+    "category": "Basics & Courtesy",
+    "pt": "Não sei.",
+    "en": "I do not know.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-15",
+    "category": "Basics & Courtesy",
+    "pt": "Pode me ajudar?",
+    "en": "Can you help me?",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-16",
+    "category": "Basics & Courtesy",
+    "pt": "Quanto tempo?",
+    "en": "How long?",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-17",
+    "category": "Basics & Courtesy",
+    "pt": "Onde?",
+    "en": "Where?",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-18",
+    "category": "Basics & Courtesy",
+    "pt": "Quando?",
+    "en": "When?",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-19",
+    "category": "Basics & Courtesy",
+    "pt": "Agora.",
+    "en": "Now.",
+    "note": ""
+  },
+  {
+    "id": "basics-and-courtesy-20",
+    "category": "Basics & Courtesy",
+    "pt": "Até logo!",
+    "en": "See you soon!",
+    "note": ""
+  }
+]
