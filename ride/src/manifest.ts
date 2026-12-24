@@ -6,7 +6,7 @@ export const manifest: PluginManifest = {
   apiVersion: '1',
   title: 'Fala — Portuguese for Travel',
   shortDescription: 'A 200-phrase active-recall deck for travelling in Portuguese-speaking places.',
-  category: 'focus',
+  category: 'fun',
   icon: '◌',
   accent: '#d45b35',
   maturity: 'pilot',
