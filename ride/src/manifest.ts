@@ -30,5 +30,6 @@ export const manifest: PluginManifest = {
   },
   stateSchemaVersion: 1,
   privacy: { sensitivity: 'low', cloudSyncDefault: 'on' },
+  backend: { storage: 'shell-snapshot', callables: [], collections: [], secrets: [] },
   routes: [],
 };
